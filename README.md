@@ -26,8 +26,6 @@
 
 <p align="center">
   <img src="./icons/github-stats.svg" alt="Lifetime GitHub stats: commits, pull requests, contributions, stars, and issues" />
-  <br />
-  <sub>Commits are from GitHub’s default-branch index. Contributions sum every year of GitHub profile activity.</sub>
 </p>
 
 ---
