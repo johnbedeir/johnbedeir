@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="250" viewBox="0 0 500 250" role="img" aria-labelledby="title description">
+  <title id="title">JohnyDev's lifetime GitHub stats</title>
+  <desc id="description">Commits: 1,773; Pull requests opened: 3,720; GitHub contributions: 8,547; Stars earned: 496; Issues opened: 2,660</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .title { fill: #7aa2f7; font-size: 23px; font-weight: 700; }
+    .subtitle { fill: #a9b1d6; font-size: 14px; }
+    .label, .value { font-size: 17px; font-weight: 600; }
+    .label { fill: #c0caf5; }
+    .value { fill: #7dcfff; }
+  </style>
+  <rect x="0" y="0" width="500" height="250" rx="8" fill="#1a1b26"/>
+  <text class="title" x="28" y="38">JohnyDev's GitHub Stats</text>
+  <text class="subtitle" x="28" y="62">Lifetime activity since 2015</text>
+  <text class="label" x="28" y="104">Commits</text>
+  <text class="value" x="472" y="104" text-anchor="end">1,773</text>
+  <text class="label" x="28" y="134">Pull requests opened</text>
+  <text class="value" x="472" y="134" text-anchor="end">3,720</text>
+  <text class="label" x="28" y="164">GitHub contributions</text>
+  <text class="value" x="472" y="164" text-anchor="end">8,547</text>
+  <text class="label" x="28" y="194">Stars earned</text>
+  <text class="value" x="472" y="194" text-anchor="end">496</text>
+  <text class="label" x="28" y="224">Issues opened</text>
+  <text class="value" x="472" y="224" text-anchor="end">2,660</text>
+</svg>
